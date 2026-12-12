@@ -1,0 +1,14 @@
+.live-recipes{margin:55px 0 35px}
+.live-recipes-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.live-recipes-heading h2{font-size:clamp(22px,2vw,30px)}
+.live-recipes-heading p,.live-recipe-card p{color:#777;font-size:14px;margin-top:5px}
+.live-recipes button{border:0;background:tomato;color:#fff;padding:10px 18px;border-radius:6px;cursor:pointer;font:inherit}
+.live-recipes button:disabled{opacity:.6;cursor:not-allowed}
+.live-recipes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.live-recipe-card{border:1px solid #eee;border-radius:12px;overflow:hidden;background:#fff}
+.live-recipe-card img{width:100%;height:145px;object-fit:cover;display:block}
+.live-recipe-card div{padding:12px}
+.live-recipe-card h3{font-size:16px}
+.api-message,.api-error{padding:18px;border-radius:8px;background:#fff4f1;color:#555}
+.api-error button{margin-top:10px}
+@media(max-width:550px){.live-recipes-heading{align-items:flex-start;flex-direction:column}}

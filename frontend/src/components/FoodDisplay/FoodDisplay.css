@@ -1,0 +1,8 @@
+.food-display{margin-top:30px}
+.food-display h2{font-size:max(2vw,24px);font-weight:600}
+.food-tools{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.food-tools input,.food-tools select{padding:12px 14px;border:1px solid #d8d8d8;border-radius:8px;background:#fff;font:inherit;min-width:220px;outline-color:tomato}
+.food-result-count{font-size:14px;color:#777;margin-top:12px}
+.food-display-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin-top:22px;gap:30px;row-gap:45px}
+.food-empty{padding:25px 0;color:#777}
+@media(max-width:600px){.food-tools{flex-direction:column}.food-tools input,.food-tools select{width:100%;min-width:0}}
